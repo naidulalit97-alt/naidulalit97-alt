@@ -19,7 +19,7 @@ I'm passionate about software development, problem-solving, and contributing to 
 - **Tools:** Git, GitHub
 - **Interests:** Open Source, Software Engineering, Debugging, Testing
 
- 🌍 Open-Source Contributions
+ 🌍 Open-Source Work
 
 Here are some of my contributions to external open-source projects.
 
