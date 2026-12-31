@@ -1,15 +1,19 @@
- Hi, I'm Lalit Naidu 👋
+# Hi, I'm Lalit Naidu 👋
 
-### C++ Developer | Open-Source Contributor | Python Learner
+### C++ Developer | Systems Programming | Open-Source Contributor
+
+Building reliable software through C++, testing, debugging and open-source contributions.
+
+**Languages & Tools:** C++ · Python · C · CMake · Linux · Git
 
 I'm passionate about software development, problem-solving, and contributing to real-world open-source projects. I enjoy exploring codebases, fixing bugs, writing tests, and building reliable software.
 
- 🚀 About Me
+## 🚀 Currently Working On
 
-- 💻 Interested in C++ and Python development.
-- 🌱 Exploring software testing, CMake, and open-source development.
-- 🤝 Contributing bug fixes, improvements, tests, and documentation to open-source projects.
-- 🎯 Focused on writing clean, reliable, and maintainable code.
+- Sparse matrix algorithms and validation.
+- C++ testing and reliability.
+- RISC-V verification.
+- Open-source contributions.
 
  🛠️ Technologies & Tools
 
