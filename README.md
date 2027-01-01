@@ -17,10 +17,9 @@ I'm passionate about software development, problem-solving, and contributing to 
 
  🛠️ Technologies & Tools
 
-- **Languages:** C++, Python
+- **Languages & Tools:** C++ · C · Python · SystemVerilog · CMake · pytest · Linux · Git
 - **Build Tools:** CMake
 - **Testing:** pytest, C++ testing
-- **Tools:** Git, GitHub
 - **Interests:** Open Source, Software Engineering, Debugging, Testing
 
  ## 🌍 Open-Source Work
@@ -69,6 +68,7 @@ Contributing bug fixes, validation, testing, memory safety and developer tooling
 
 - **GitHub:** [@naidulalit97-alt](https://github.com/naidulalit97-alt)
 
+- **LinkedIn:** [Lalit Naidu](https://www.linkedin.com/in/naidu-lalit-00bb3937b)
 ---
 
 *Learning continuously. Building consistently. Contributing to open source.*
