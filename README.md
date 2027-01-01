@@ -65,11 +65,6 @@ Contributing bug fixes, validation, testing, memory safety and developer tooling
 - [neural-sparse-cpp #65 — Add Seismic fixture generator](https://github.com/opensearch-project/neural-sparse-cpp/pull/65)
   Added an optional CMake target to generate Seismic fixtures and expected search results.
 
-### Python
-
-- [pytest #15595 — Subtest skip reporting clarification](https://github.com/pytest-dev/pytest/issues/15595)
-  Proposed a documentation clarification about skipped subtests. PR not submitted yet.
-
 📫 Connect With Me
 
 - **GitHub:** [@naidulalit97-alt](https://github.com/naidulalit97-alt)
